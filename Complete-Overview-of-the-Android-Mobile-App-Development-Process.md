@@ -39,3 +39,9 @@ The next step is to submit your new app in the [Android App Development](https:/
 **8. Promotion**
 
 Uploading your new app in the app store isn’t the end process. After submitting the app, you’ll want to ensure that you have an effective marketing and PR strategy in place. A strong social media push will also be important so that news about your new app can reach the critical mass.
+
+Related Links:- 
+
+[Aloha Technology](http://diverhaven.com/news/aloha-technology-helps-migration-from-legacy-systems-to-modern-system-with-ease/0145190)
+
+[Aloha Technology PVT LTD](http://nextnewtech.com/news/aloha-technology-helps-speed-time-to-market-with-isv-services/0146211)
